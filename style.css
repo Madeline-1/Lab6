@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: gray;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+button {
+    background-color: #303030;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+#users {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.card {
+    width: 220px;
+    background-color: #303030;
+    color: white;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card p {
+    margin: 12px;
+    font-size: 14px;
+}
